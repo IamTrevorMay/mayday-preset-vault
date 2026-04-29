@@ -1,0 +1,13 @@
+{
+  "name": "mayday-preset-vault",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Capture, save, and re-apply Premiere Pro effect stacks across clips and projects",
+  "scripts": {
+    "build": "node build.js",
+    "package": "node build.js && node package.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0"
+  }
+}
